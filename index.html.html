@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseño Digital PRO MAX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--dark:#2f2f2f;
+--orange:#ef4f1d;
+--white:#ffffff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:var(--dark);color:var(--white);}
+
+/* NAV */
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 8%;position:fixed;width:100%;
+background:rgba(47,47,47,0.9);backdrop-filter:blur(10px);z-index:1000;
+}
+
+nav img{height:50px;}
+
+/* HERO */
+.hero{
+height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;
+}
+
+.hero h1{font-size:3rem;}
+.hero span{color:var(--orange);}
+.hero p{margin-top:15px;opacity:.8;}
+
+.btn{
+margin-top:25px;padding:15px 30px;background:var(--orange);
+border-radius:30px;color:white;text-decoration:none;font-weight:600;
+display:inline-block;transition:.3s;
+}
+.btn:hover{transform:scale(1.1);}
+
+.btn-ig{
+margin-top:15px;
+padding:12px 25px;
+background:linear-gradient(45deg,#833ab4,#fd1d1d,#fcb045);
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+/* sections */
+section{padding:100px 8%;}
+.title{text-align:center;margin-bottom:60px;}
+.title span{color:var(--orange);}
+
+/* grid */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* cards */
+.card{
+background:#3a3a3a;padding:25px;border-radius:20px;
+transition:.3s;
+}
+.card:hover{transform:translateY(-10px);}
+
+/* before after */
+.ba img{
+width:100%;
+border-radius:15px;
+}
+
+/* testimonials */
+.testimonial{
+background:#3a3a3a;padding:25px;border-radius:20px;
+}
+
+/* CTA */
+.cta{
+text-align:center;
+background:linear-gradient(135deg,var(--orange),#ff7b47);
+border-radius:20px;padding:60px 20px;
+}
+
+/* whatsapp */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;padding:15px;border-radius:50%;
+text-decoration:none;font-size:22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<img src="logo-white.png">
+</nav>
+
+<section class="hero">
+<h1>Esto no es diseño... <span>es crecimiento.</span></h1>
+<p>Transformamos redes en herramientas de venta.</p>
+<a class="btn" href="https://wa.me/542612599526">Quiero resultados</a>
+<a class="btn-ig" href="https://www.instagram.com/mf.disenodigital">Ver Instagram</a>
+</section>
+
+<section>
+<div class="title"><h2>Servicios</h2></div>
+<div class="grid">
+<div class="card"><h3>Redes</h3><p>Estrategia + contenido.</p></div>
+<div class="card"><h3>Branding</h3><p>Identidad que impacta.</p></div>
+<div class="card"><h3>Web</h3><p>Convierte visitas.</p></div>
+<div class="card"><h3>Ads</h3><p>Clientes reales.</p></div>
+</div>
+</section>
+
+<section>
+<div class="title"><h2>Antes vs Después</h2></div>
+<div class="grid">
+<div class="ba">
+<h3>Antes</h3>
+<img src="ANTES.png">
+</div>
+<div class="ba">
+<h3>Después</h3>
+<img src="DESPUES.png">
+</div>
+</div>
+</section>
+
+<section>
+<div class="title"><h2>Resultados</h2></div>
+<div class="grid">
+
+<div class="testimonial">
+<p>"El crecimiento fue evidente desde el primer mes."</p>
+<strong>- Emanuel (GenFit)</strong>
+</div>
+
+<div class="testimonial">
+<p>"La organización del contenido me ayudó muchísimo a ordenarme en mis publicaciones."</p>
+<strong>- Agostina (GetWild)</strong>
+</div>
+
+<div class="testimonial">
+<p>"El rebranding marcó un antes y un después en EfoCiencia y Fundación Hagamos Todo por Educar en Ciencia."</p>
+<strong>- Gustavo</strong>
+</div>
+
+<div class="testimonial">
+<p>"Ahora uso mis redes de forma profesional."</p>
+<strong>- Evelyn</strong>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<h2>Si querés resultados distintos, actuá distinto.</h2>
+<a class="btn" href="https://wa.me/542612599526">Hablemos</a>
+</section>
+
+<a href="https://wa.me/542612599526" class="whatsapp">💬</a>
+
+</body>
+</html>
